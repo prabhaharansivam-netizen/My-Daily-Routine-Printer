@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="vjNanf_th3e0ALIwCqXo">
+    <mxGraphModel dx="766" dy="500" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Start(Wake up)" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-3" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="409.5" y="310" as="sourcePoint" />
+            <mxPoint x="409.5" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-4" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="170" as="sourcePoint" />
+            <mxPoint x="410" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Brush my teeth and sit for online classes" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Take a bath after 1:30 PM" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-8" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" target="RPjMxQfdyGAgtXVkZ9hc-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="410" y="450" as="sourcePoint" />
+            <mxPoint x="420" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Watch TV and eat my lunch" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-10" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="560" />
+            </Array>
+            <mxPoint x="410" y="580" as="sourcePoint" />
+            <mxPoint x="410" y="512" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Attend my coding class at Codingal" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-13" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="RPjMxQfdyGAgtXVkZ9hc-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="730" as="sourcePoint" />
+            <mxPoint x="420" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Play with my friends" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-15" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="RPjMxQfdyGAgtXVkZ9hc-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="873" as="sourcePoint" />
+            <mxPoint x="419" y="792" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Do my homework, study and eat my dinner" vertex="1">
+          <mxGeometry height="60" width="120" x="351" y="864" as="geometry" />
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-17" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="1008" as="sourcePoint" />
+            <mxPoint x="409.5" y="927" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RPjMxQfdyGAgtXVkZ9hc-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="End (Sleep)" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="999" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
